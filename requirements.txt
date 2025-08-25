@@ -1,0 +1,8 @@
+Django
+psycopg2-binary
+python-dotenv
+djangorestframework
+PyJWT
+pyngrok
+django-cors-headers
+Pillow
